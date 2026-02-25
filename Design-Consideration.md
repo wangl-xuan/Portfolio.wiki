@@ -1,10 +1,11 @@
 
 ## Overview
-
+I am creating a website to showcase my academic achievements from my last year's digital technology course.
 
 
 ## End Users
-
+Classmates and new students in digital technology class.
+They like tidy and 
 
 
 ## Requirements
@@ -25,17 +26,17 @@
 ## Implications
 
 ### Aesthetics
->Aesthetics is about...
+>Aesthetics is about how my website  is tidy enough and clear to visit.
 
->I will address this by...
+>I will address this by make the color in my website more contrastive.
 
 ### Functionality
->Functionality is about...
+>Functionality is about the coding are correct and outcome successfully.
 
->I will address this by...
+>I will address this by check my code when I'm coding.
 
 ### Usability
->Usability is about...
+>Usability is about my wesite is easy to use.
 
->I will address this by...
+>I will address this by show to my friends and get some reflection.
 
