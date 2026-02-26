@@ -4,9 +4,9 @@ I am creating a website to showcase my academic achievements from my last year's
 
 
 ## End Users
-Classmates and new students in digital technology class.
-They like tidy and 
+The end users of my portfolio are university admission officers and future employers. They want to see my creativity, skills, and personal style.
 
+They will look for clear presentation, strong design ability, and original ideas. My portfolio should be easy to understand, visually appealing, and professional.
 
 ## Requirements
 
