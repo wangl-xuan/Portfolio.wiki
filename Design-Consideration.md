@@ -11,17 +11,17 @@ They will look for clear presentation, strong design ability, and original ideas
 ## Requirements
 
 - Navigation Bar
-    - Link to Homepage
-    - Spec2
-    - Spec3
-- Req2
-    - Spec1
-    - Spec2
-    - Spec3
-- Req3
-    - Spec1
-    - Spec2
-    - Spec3
+    - Link to Home, About and Projects pages
+    - Black and yellow
+    - Have my name
+- Text
+    - Must be 30px size
+    - Don't fill the entire line
+    - Black color
+- Pictures
+    - Have the rounded corner
+    - Don't be too big
+    - Clear images
 
 ## Implications
 
